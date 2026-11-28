@@ -1,14 +1,15 @@
 # BiliMash · CS:GO 风射击演习
 
-在 B 站首页使用虚构的光学装置完成页面演习。
+参考《CS:GO》的玩法，做成了 B 站桌面网页上的 Chrome 扩展。选一种演习模式，用光学装置瞄准封面目标。左键发出脉冲，按 R 充能。
 
-[在 B 站观看 BiliMash 展示视频](https://www.bilibili.com/video/BV1WDxk6bEVD/)
+**[下载 v1.0.1 安装 ZIP](https://github.com/wynicetomeetyou/BiliMash-csgo/releases/download/v1.0.1/BiliMash-csgo-v1.0.1.zip)** · [观看 B 站展示视频](https://www.bilibili.com/video/BV1WDxk6bEVD/)
 
-## 下载与安装
+## 安装
 
-在本仓库右侧 **Releases** 打开 `v1.0.1`，从 **Assets** 下载 `BiliMash-neon-range-v1.0.1.zip`。安装 ZIP 含有扩展及运行素材，解压后即可加载。GitHub 自动生成的 `Source code (zip)` 供开发使用。
-
-桌面 Chrome 120 或更新版本的具体操作见 [安装与操作](安装与操作.md)。
+1. 下载上面的 ZIP 并全部解压。
+2. 在桌面 Chrome 打开 `chrome://extensions`，开启「开发者模式」。
+3. 点「加载已解压的扩展程序」，选含有 `manifest.json` 的文件夹。
+4. 刷新 B 站页面，再按下面的玩法说明开始。 [完整安装说明](安装与操作.md)
 
 ## 怎么玩
 
