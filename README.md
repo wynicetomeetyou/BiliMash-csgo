@@ -1,4 +1,4 @@
-# BiliMash · 霓虹演习场
+# BiliMash · CS:GO 风射击演习
 
 在 B 站首页使用虚构的光学装置完成页面演习。
 
@@ -6,13 +6,13 @@
 
 ## 下载与安装
 
-在本仓库右侧 **Releases** 打开 `v1.0.0`，从 **Assets** 下载 `BiliMash-neon-range-v1.0.0.zip`。安装 ZIP 含有扩展及运行素材，解压后即可加载。GitHub 自动生成的 `Source code (zip)` 供开发使用。
+在本仓库右侧 **Releases** 打开 `v1.0.1`，从 **Assets** 下载 `BiliMash-neon-range-v1.0.1.zip`。安装 ZIP 含有扩展及运行素材，解压后即可加载。GitHub 自动生成的 `Source code (zip)` 供开发使用。
 
 桌面 Chrome 120 或更新版本的具体操作见 [安装与操作](安装与操作.md)。
 
 ## 怎么玩
 
-点「进入霓虹演习场」，选择演习并开始。按 HUD 提示操作。Esc 退出并恢复页面。
+点「进入 CS:GO 风射击演习」，选择演习并开始。按 HUD 提示操作。Esc 退出并恢复页面。
 
 ## 从源码构建
 

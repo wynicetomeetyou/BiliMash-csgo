@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
-  "name": "BiliMash · 霓虹演习场",
-  "version": "1.0.0",
+  "name": "BiliMash · CS:GO 风射击演习",
+  "version": "1.0.1",
   "description": "在 B 站首页用光学装置清除虚拟目标，体验首页闯关、校准信标、守护视频和护送 UP。按 Esc 恢复网页。",
   "minimum_chrome_version": "120",
   "action": {
@@ -11,7 +11,7 @@
       "48": "icons/icon48.png",
       "128": "icons/icon128.png"
     },
-    "default_title": "BiliMash · 霓虹演习场"
+    "default_title": "BiliMash · CS:GO 风射击演习"
   },
   "icons": {
     "16": "icons/icon16.png",

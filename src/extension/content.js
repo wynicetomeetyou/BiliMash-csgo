@@ -15,12 +15,12 @@ function notify(reason){
 function toggle(){
   if(current){current.deactivate('exit');return {ok:true};}
   if(location.hostname!=='www.bilibili.com'||location.pathname!=='/')return {ok:false,message:'请先打开 B站首页。'};
-  if(!launcher)return {ok:false,message:'已加载另一份 霓虹演习场，请停用旧版并刷新页面。'};
+  if(!launcher)return {ok:false,message:'已加载另一份 CS:GO 风射击演习，请停用旧版并刷新页面。'};
   if(document.querySelector('#bilimash-csgo-root,#bilicraft-root,#bilimash-root')){
     const duplicate=!!document.getElementById('bilimash-csgo-root');
-    clearNotice();notice=document.createElement('div');notice.id='bilimash-csgo-notice';notice.style.cssText='position:fixed;top:90px;left:20px;z-index:2147483647;padding:16px;background:#18222b;color:#fff;font:14px Microsoft YaHei';notice.textContent='检测到其他 BiliMash / BiliCraft 主题。请先停用该扩展并刷新页面，再体验 霓虹演习场。';document.documentElement.append(notice);noticeTimer=setTimeout(clearNotice,8000);
-    if(duplicate)notice.textContent='另一份 霓虹演习场 扩展正在运行或留下了界面。请关闭另一份扩展并刷新页面后重试。';
-    const message=duplicate?'请关闭另一份 霓虹演习场 扩展并刷新页面':'请先停用其他 BiliMash / BiliCraft 主题并刷新页面';
+    clearNotice();notice=document.createElement('div');notice.id='bilimash-csgo-notice';notice.style.cssText='position:fixed;top:90px;left:20px;z-index:2147483647;padding:16px;background:#18222b;color:#fff;font:14px Microsoft YaHei';notice.textContent='检测到其他 BiliMash / BiliCraft 主题。请先停用该扩展并刷新页面，再体验 CS:GO 风射击演习。';document.documentElement.append(notice);noticeTimer=setTimeout(clearNotice,8000);
+    if(duplicate)notice.textContent='另一份 CS:GO 风射击演习 扩展正在运行或留下了界面。请关闭另一份扩展并刷新页面后重试。';
+    const message=duplicate?'请关闭另一份 CS:GO 风射击演习 扩展并刷新页面':'请先停用其他 BiliMash / BiliCraft 主题并刷新页面';
     launcher.showMessage(message);return {ok:false,message};
   }
   clearNotice();

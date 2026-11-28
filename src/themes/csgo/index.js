@@ -33,7 +33,7 @@ export class CSGOTheme {
    this.view.load(this.manifest);this.audio.load(this.manifest);
    if(this.disposed)return;
    this.select();this.prev=this.now();this.raf=requestAnimationFrame(()=>this.frame());
-  }catch(error){if(!this.disposed){console.error('[BiliMash 霓虹演习场]',error);this.deactivate('asset-error');}}
+  }catch(error){if(!this.disposed){console.error('[BiliMash CS:GO 风射击演习]',error);this.deactivate('asset-error');}}
  }
  select(){
   this.clearScope();this.closeShop();this.state='selecting';this.held=false;this.interacting=false;this.round=null;this.protectedId=null;this.grenades=1;this.smokes=1;this.combat?.finish();this.combat=null;this.smokeField.clear();this.defuseSound=false;this.eliminated.clear();this.captured.clear();this.mutations.restoreAll();this.audio.stop();this.loadout?.dispose();
