@@ -1,0 +1,769 @@
+{
+  "weapons": {
+    "ak47": {
+      "shape": "halo",
+      "label": "折光环",
+      "color": "#81f5d4",
+      "icon": "ui/halo.svg",
+      "price": 2400,
+      "stats": {
+        "magSize": 24,
+        "reserve": 72,
+        "cycleMs": 125,
+        "damage": 36,
+        "automatic": true
+      },
+      "reloadCommitMs": 590,
+      "clips": {
+        "idle": {
+          "durationMs": 1800
+        },
+        "draw": {
+          "durationMs": 360
+        },
+        "fire": {
+          "durationMs": 125
+        },
+        "reload": {
+          "durationMs": 820
+        },
+        "inspect": {
+          "durationMs": 1120
+        },
+        "stab": {
+          "durationMs": 670
+        }
+      },
+      "sounds": {
+        "fire": "haloPulse"
+      },
+      "soundEvents": {
+        "draw": [
+          {
+            "sound": "deviceOn",
+            "atMs": 0
+          }
+        ],
+        "reload": [
+          {
+            "sound": "deviceOn",
+            "atMs": 0
+          },
+          {
+            "sound": "charged",
+            "atMs": 590
+          }
+        ],
+        "inspect": [
+          {
+            "sound": "check",
+            "atMs": 110
+          }
+        ],
+        "fire": []
+      }
+    },
+    "deagle": {
+      "shape": "orb",
+      "label": "火花球",
+      "color": "#ffc97a",
+      "icon": "ui/orb.svg",
+      "price": 0,
+      "stats": {
+        "magSize": 8,
+        "reserve": 32,
+        "cycleMs": 235,
+        "damage": 44,
+        "automatic": false
+      },
+      "reloadCommitMs": 590,
+      "clips": {
+        "idle": {
+          "durationMs": 1800
+        },
+        "draw": {
+          "durationMs": 360
+        },
+        "fire": {
+          "durationMs": 235
+        },
+        "reload": {
+          "durationMs": 820
+        },
+        "inspect": {
+          "durationMs": 1120
+        },
+        "stab": {
+          "durationMs": 670
+        }
+      },
+      "sounds": {
+        "fire": "orbPulse"
+      },
+      "soundEvents": {
+        "draw": [
+          {
+            "sound": "deviceOn",
+            "atMs": 0
+          }
+        ],
+        "reload": [
+          {
+            "sound": "deviceOn",
+            "atMs": 0
+          },
+          {
+            "sound": "charged",
+            "atMs": 590
+          }
+        ],
+        "inspect": [
+          {
+            "sound": "check",
+            "atMs": 110
+          }
+        ],
+        "fire": []
+      }
+    },
+    "awp": {
+      "shape": "prism",
+      "label": "偏振镜",
+      "color": "#c6aaed",
+      "icon": "ui/prism.svg",
+      "price": 4100,
+      "stats": {
+        "magSize": 6,
+        "reserve": 24,
+        "cycleMs": 620,
+        "damage": 95,
+        "automatic": false
+      },
+      "reloadCommitMs": 590,
+      "clips": {
+        "idle": {
+          "durationMs": 1800
+        },
+        "draw": {
+          "durationMs": 360
+        },
+        "fire": {
+          "durationMs": 420
+        },
+        "reload": {
+          "durationMs": 820
+        },
+        "inspect": {
+          "durationMs": 1120
+        },
+        "stab": {
+          "durationMs": 670
+        }
+      },
+      "sounds": {
+        "fire": "prismPulse"
+      },
+      "soundEvents": {
+        "draw": [
+          {
+            "sound": "deviceOn",
+            "atMs": 0
+          }
+        ],
+        "reload": [
+          {
+            "sound": "deviceOn",
+            "atMs": 0
+          },
+          {
+            "sound": "charged",
+            "atMs": 590
+          }
+        ],
+        "inspect": [
+          {
+            "sound": "check",
+            "atMs": 110
+          }
+        ],
+        "fire": []
+      }
+    },
+    "knife": {
+      "shape": "probe",
+      "label": "接触探头",
+      "color": "#f5a9db",
+      "icon": "ui/probe.svg",
+      "price": 0,
+      "stats": {
+        "magSize": 0,
+        "reserve": 0,
+        "cycleMs": 520,
+        "damage": 40,
+        "automatic": false,
+        "melee": true
+      },
+      "reloadCommitMs": 590,
+      "clips": {
+        "idle": {
+          "durationMs": 1800
+        },
+        "draw": {
+          "durationMs": 360
+        },
+        "fire": {
+          "durationMs": 420
+        },
+        "reload": {
+          "durationMs": 820
+        },
+        "inspect": {
+          "durationMs": 1120
+        },
+        "stab": {
+          "durationMs": 670
+        }
+      },
+      "sounds": {
+        "fire": "probePulse"
+      },
+      "soundEvents": {
+        "draw": [
+          {
+            "sound": "deviceOn",
+            "atMs": 0
+          }
+        ],
+        "reload": [
+          {
+            "sound": "deviceOn",
+            "atMs": 0
+          },
+          {
+            "sound": "charged",
+            "atMs": 590
+          }
+        ],
+        "inspect": [
+          {
+            "sound": "check",
+            "atMs": 110
+          }
+        ],
+        "fire": []
+      }
+    }
+  },
+  "effects": {
+    "knife": {
+      "slash": "effects/contact.svg"
+    },
+    "smoke": {
+      "sprite": "effects/field.svg"
+    }
+  },
+  "sounds": {
+    "haloPulse": {
+      "duration": 0.175,
+      "notes": [
+        [
+          0,
+          0.16,
+          360,
+          -170,
+          0.43
+        ],
+        [
+          0,
+          0.045,
+          1400,
+          -600,
+          0.13
+        ]
+      ]
+    },
+    "orbPulse": {
+      "duration": 0.205,
+      "notes": [
+        [
+          0,
+          0.19,
+          540,
+          120,
+          0.4
+        ],
+        [
+          0.045,
+          0.12,
+          715,
+          -170,
+          0.15
+        ]
+      ]
+    },
+    "prismPulse": {
+      "duration": 0.265,
+      "notes": [
+        [
+          0,
+          0.25,
+          830,
+          -620,
+          0.42
+        ],
+        [
+          0,
+          0.12,
+          1530,
+          -350,
+          0.12
+        ]
+      ]
+    },
+    "probePulse": {
+      "duration": 0.165,
+      "notes": [
+        [
+          0,
+          0.15,
+          920,
+          -540,
+          0.25
+        ]
+      ]
+    },
+    "deviceOn": {
+      "duration": 0.245,
+      "notes": [
+        [
+          0,
+          0.08,
+          261,
+          180,
+          0.26
+        ],
+        [
+          0.09,
+          0.14,
+          392,
+          30,
+          0.23
+        ]
+      ]
+    },
+    "charged": {
+      "duration": 0.255,
+      "notes": [
+        [
+          0,
+          0.09,
+          522,
+          0,
+          0.26
+        ],
+        [
+          0.1,
+          0.14,
+          698,
+          0,
+          0.23
+        ]
+      ]
+    },
+    "check": {
+      "duration": 0.195,
+      "notes": [
+        [
+          0,
+          0.06,
+          880,
+          60,
+          0.18
+        ],
+        [
+          0.1,
+          0.08,
+          1108,
+          -35,
+          0.14
+        ]
+      ]
+    },
+    "radioGo": {
+      "duration": 0.525,
+      "notes": [
+        [
+          0,
+          0.12,
+          392,
+          0,
+          0.25
+        ],
+        [
+          0.11,
+          0.14,
+          523,
+          0,
+          0.25
+        ],
+        [
+          0.23,
+          0.28,
+          659,
+          0,
+          0.23
+        ]
+      ]
+    },
+    "awpZoom": {
+      "duration": 0.165,
+      "notes": [
+        [
+          0,
+          0.15,
+          360,
+          460,
+          0.19
+        ]
+      ]
+    },
+    "radioSmoke": {
+      "duration": 0.145,
+      "notes": [
+        [
+          0,
+          0.13,
+          320,
+          140,
+          0.23
+        ]
+      ]
+    },
+    "smokeExplode": {
+      "duration": 0.325,
+      "notes": [
+        [
+          0,
+          0.31,
+          270,
+          -170,
+          0.25
+        ]
+      ]
+    },
+    "smokeEmit": {
+      "duration": 0.635,
+      "notes": [
+        [
+          0,
+          0.62,
+          215,
+          -70,
+          0.15
+        ],
+        [
+          0.04,
+          0.5,
+          288,
+          -90,
+          0.08
+        ]
+      ]
+    },
+    "armorHit": {
+      "duration": 0.185,
+      "notes": [
+        [
+          0,
+          0.17,
+          760,
+          -270,
+          0.22
+        ]
+      ]
+    },
+    "playerHurt": {
+      "duration": 0.255,
+      "notes": [
+        [
+          0,
+          0.24,
+          245,
+          -105,
+          0.35
+        ]
+      ]
+    },
+    "fireInTheHole": {
+      "duration": 0.125,
+      "notes": [
+        [
+          0,
+          0.11,
+          610,
+          -30,
+          0.24
+        ]
+      ]
+    },
+    "heExplode": {
+      "duration": 0.465,
+      "notes": [
+        [
+          0,
+          0.45,
+          325,
+          -245,
+          0.37
+        ],
+        [
+          0.05,
+          0.28,
+          496,
+          -390,
+          0.18
+        ]
+      ]
+    },
+    "knifeStab": {
+      "duration": 0.22,
+      "notes": [
+        [
+          0,
+          0.17,
+          950,
+          -660,
+          0.34
+        ],
+        [
+          0.075,
+          0.13,
+          560,
+          -120,
+          0.16
+        ]
+      ]
+    },
+    "knifeHit": {
+      "duration": 0.165,
+      "notes": [
+        [
+          0,
+          0.15,
+          790,
+          140,
+          0.3
+        ]
+      ]
+    },
+    "defuseStart": {
+      "duration": 0.325,
+      "notes": [
+        [
+          0,
+          0.12,
+          510,
+          100,
+          0.22
+        ],
+        [
+          0.15,
+          0.16,
+          637,
+          110,
+          0.17
+        ]
+      ]
+    },
+    "defuseFinish": {
+      "duration": 0.325,
+      "notes": [
+        [
+          0,
+          0.19,
+          669,
+          145,
+          0.26
+        ],
+        [
+          0.12,
+          0.19,
+          891,
+          200,
+          0.22
+        ]
+      ]
+    },
+    "bombDefused": {
+      "duration": 0.335,
+      "notes": [
+        [
+          0,
+          0.32,
+          775,
+          116,
+          0.24
+        ]
+      ]
+    },
+    "hostageRescued": {
+      "duration": 0.475,
+      "notes": [
+        [
+          0,
+          0.22,
+          480,
+          80,
+          0.23
+        ],
+        [
+          0.18,
+          0.28,
+          675,
+          40,
+          0.21
+        ]
+      ]
+    },
+    "rescueStart": {
+      "duration": 0.315,
+      "notes": [
+        [
+          0,
+          0.12,
+          590,
+          54,
+          0.22
+        ],
+        [
+          0.14,
+          0.16,
+          679,
+          58,
+          0.17
+        ]
+      ]
+    },
+    "bombExplode": {
+      "duration": 0.535,
+      "notes": [
+        [
+          0,
+          0.52,
+          210,
+          -145,
+          0.32
+        ],
+        [
+          0.04,
+          0.31,
+          333,
+          -266,
+          0.12
+        ]
+      ]
+    },
+    "bombBeep": {
+      "duration": 0.13,
+      "notes": [
+        [
+          0,
+          0.115,
+          764,
+          0,
+          0.24
+        ]
+      ]
+    },
+    "bombBeepFast": {
+      "duration": 0.105,
+      "notes": [
+        [
+          0,
+          0.09,
+          997,
+          13,
+          0.25
+        ]
+      ]
+    },
+    "bombPlanted": {
+      "duration": 0.285,
+      "notes": [
+        [
+          0,
+          0.11,
+          451,
+          -90,
+          0.21
+        ],
+        [
+          0.12,
+          0.15,
+          580,
+          12,
+          0.18
+        ]
+      ]
+    },
+    "win": {
+      "duration": 1.065,
+      "notes": [
+        [
+          0,
+          0.26,
+          392,
+          0,
+          0.24
+        ],
+        [
+          0.123,
+          0.29,
+          494,
+          0,
+          0.22
+        ],
+        [
+          0.25,
+          0.52,
+          587,
+          0,
+          0.23
+        ],
+        [
+          0.4,
+          0.65,
+          783,
+          0,
+          0.15
+        ]
+      ]
+    },
+    "lose": {
+      "duration": 0.835,
+      "notes": [
+        [
+          0,
+          0.25,
+          587,
+          0,
+          0.2
+        ],
+        [
+          0.16,
+          0.26,
+          494,
+          0,
+          0.21
+        ],
+        [
+          0.34,
+          0.48,
+          370,
+          -30,
+          0.22
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "entries": {
+    "content": "src/extension/content.js",
+    "background": "src/extension/background.js"
+  },
+  "minify": true
+}
